@@ -1,0 +1,121 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\LITERACY> bash
+bash : The term 'bash' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ bash
++ ~~~~
+    + CategoryInfo          : ObjectNotFound: (bash:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\LITERACY> # show where you are
+PS C:\Users\LITERACY> pwd
+
+Path
+----
+C:\Users\LITERACY
+
+
+PS C:\Users\LITERACY>
+PS C:\Users\LITERACY> # list all files and folders
+PS C:\Users\LITERACY> ls
+
+
+    Directory: C:\Users\LITERACY
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         5/21/2025   4:29 PM                Activator
+d-r---          7/4/2025   4:41 PM                Contacts
+d-r---        10/14/2025   1:12 PM                Desktop
+d-r---        10/14/2025  10:46 AM                Documents
+d-r---        10/14/2025   1:12 PM                Downloads
+d-r---          7/4/2025   4:41 PM                Favorites
+d-r---          7/4/2025   4:41 PM                Links
+d-r---          7/4/2025   4:41 PM                Music
+dar--l        10/13/2025  10:14 AM                OneDrive
+d-r---        10/14/2025   3:42 PM                Pictures
+d-r---          7/4/2025   4:41 PM                Saved Games
+d-r---          7/4/2025   4:41 PM                Searches
+d-r---         7/12/2025   2:14 PM                Videos
+-a----         1/17/2015  12:17 PM         706893 HFV.exe
+
+
+PS C:\Users\LITERACY>
+PS C:\Users\LITERACY> # make a new folder (project)
+PS C:\Users\LITERACY> mkdir myproject
+
+
+    Directory: C:\Users\LITERACY
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        10/15/2025   9:55 AM                myproject
+
+
+PS C:\Users\LITERACY>
+PS C:\Users\LITERACY> # go inside that folder
+PS C:\Users\LITERACY> cd myproject
+PS C:\Users\LITERACY\myproject>
+PS C:\Users\LITERACY\myproject> # make a new file
+PS C:\Users\LITERACY\myproject> echo "Hello Literacy!" > notes.txt
+PS C:\Users\LITERACY\myproject>
+PS C:\Users\LITERACY\myproject> # show the file content
+PS C:\Users\LITERACY\myproject> cat notes.txt
+Hello Literacy!
+PS C:\Users\LITERACY\myproject> # list all files and folders
+PS C:\Users\LITERACY\myproject> echo "This is a simple project readme." > README.txt
+PS C:\Users\LITERACY\myproject> echo "print('Hello OSF!')" > sample.py
+PS C:\Users\LITERACY\myproject> ls
+
+
+    Directory: C:\Users\LITERACY\myproject
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        10/15/2025   9:55 AM             36 notes.txt
+-a----        10/15/2025  11:42 AM             70 README.txt
+-a----        10/15/2025  11:42 AM             44 sample.py
+
+
+PS C:\Users\LITERACY\myproject> notes.txt
+notes.txt : The term 'notes.txt' is not recognized as the name of a cmdlet, function, script file, or operable
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ notes.txt
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (notes.txt:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+
+Suggestion [3,General]: The command notes.txt was not found, but does exist in the current location. Windows PowerShell does not load commands fromthe current location by default. If you trust this command, instead type: ".\notes.txt". See "get-help about_Command_Precedence" for more details.
+PS C:\Users\LITERACY\myproject> README.txt
+README.txt : The term 'README.txt' is not recognized as the name of a cmdlet, function, script file, or operable
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ README.txt
++ ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (README.txt:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+
+Suggestion [3,General]: The command README.txt was not found, but does exist in the current location. Windows PowerShell does not load commands from the current location by default. If you trust this command, instead type: ".\README.txt". See "get-help about_Command_Precedence" for more details.
+PS C:\Users\LITERACY\myproject> sample.py
+sample.py : The term 'sample.py' is not recognized as the name of a cmdlet, function, script file, or operable
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ sample.py
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (sample.py:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+
+Suggestion [3,General]: The command sample.py was not found, but does exist in the current location. Windows PowerShell does not load commands fromthe current location by default. If you trust this command, instead type: ".\sample.py". See "get-help about_Command_Precedence" for more details.
+PS C:\Users\LITERACY\myproject> pip install osfclientpip install osfclientpip install osfclientpip install osfclientpip install osfclient
